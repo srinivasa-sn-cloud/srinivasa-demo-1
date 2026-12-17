@@ -1,1 +1,32 @@
 Hi This is Srinivasa File.
+
+git init
+
+
+git config --global user.name "srinivasa-sn-cloud"
+
+git config --global user.email :srinivasa.naslapura.it@gmail.com"
+
+
+git add <file name>
+
+git add . (All Files at a time)
+
+git status
+
+git diff
+
+git commit -m "Message Box"
+
+git log
+
+
+git remote add origin "URL"
+
+git push -u origin main 
+
+
+
+
+
+
